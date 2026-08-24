@@ -28,7 +28,7 @@ The SFX file being played as lit fuse sound - now configurable! Defaults to the 
 </details>
 
 <details><summary><h2>fusePos</h2></summary>
-The XYZ coordinates as array of the position of the spark VFX for the lit fuse - no configurable! For when your bombs has a non-centered shape or non-vanilla height. Defaults to the vanilla [0.45,0.3,0.45].
+The XYZ coordinates as array of the position of the spark VFX for the lit fuse - now configurable! For when your bomb has a non-centered shape or non-vanilla height. Defaults to the vanilla [0.45,0.3,0.45].
 </details>
 
 <details><summary><h2>blastType</h2></summary>
