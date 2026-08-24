@@ -16,6 +16,6 @@ This library adds:
     * This library allows support for custom explosion "blastTypes" that allow controlling drop chances. These vanilla functions called everywhere throughout the game and mods have been altered to support these potentially out-of-range values.
 
 # Getting Started
-For content mod creators just looking to add their own bomb blocks with custom behavior, check out [the new attributes (not written)](#).
+For content mod creators just looking to add their own bomb blocks with custom behavior, check out [the new attributes](../Content-‐-Overview).
 
 For code mod creates looking to add even more in-depth explosion behavior, check out [the new classes (not written)](#).
